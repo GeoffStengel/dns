@@ -1,2 +1,2 @@
 # dns
-dns website live version
+DNS — Decentralized Name Service — website live version
